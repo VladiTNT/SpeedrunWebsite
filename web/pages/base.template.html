@@ -1,0 +1,27 @@
+{{define "base-top"}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/assets/Logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="/assets/style.css" type="text/css">
+    <title>{{.Title}}</title>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <img src="/assets/Logo.png" alt="website logo">
+            <h1>Speedrun Leaderboard</h1>
+        </div>
+        <div class="options">
+            <a href="/">Home</a>
+            <a href="">Account</a>
+        </div>
+    </div>
+{{end}}
+    
+{{define "base-bottom"}}
+</body>
+</html>
+{{end}}
