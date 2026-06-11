@@ -1,5 +1,15 @@
 {{define "HomePage"}}
 {{template "base-top" .Top}}
-    <p>Nerd</p>
+    <h2>Leader boards</h2>
+    <ul>
+        {{range .Content.Leaderboards}}
+        <li class="leaderboard">
+            <a href="/leaderboards/{{.Id}}">{{.Name}}</a>
+            <p>Category: {{.Category}}</p>
+        </li>
+        {{else}}
+            <p>There are no leaderboards.</p>
+        {{end}}
+    </ul>
 {{template "base-bottom"}}
 {{end}}

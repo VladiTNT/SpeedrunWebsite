@@ -9,6 +9,7 @@ import (
 
 type Config struct {
 	Addr         string
+	DatabaseURL  string
 	ShutdownTime time.Duration
 
 	LogWriter  io.Writer
@@ -18,6 +19,7 @@ type Config struct {
 func Default() *Config {
 	return &Config{
 		Addr:         ":8080",
+		DatabaseURL:  "sqlite.db",
 		ShutdownTime: 10 * time.Second,
 
 		LogWriter:  os.Stdout,

@@ -13,6 +13,9 @@ func HomePage(tmpl *template.Template) HandlerFunc {
 			Top: components.PageTop{
 				Title: "Speedrun Leaderboard",
 			},
+			Content: map[string]any{
+				"Leaderboards": nil,
+			},
 		})
 	}
 }
