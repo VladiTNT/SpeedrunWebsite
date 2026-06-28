@@ -1,8 +1,5 @@
 # Speedrun Website
 
-## Features:
+This is a speedrun leaderboard website, I stopped working on it because I was busy and got bored of the project. To be honest I hate working with databases, LOL.
 
-- User authentication.
-- Nice looking sidebar that takes you to every important place.
-- Users can upload records to leaderboards and have them approved by an admin.
-- Admins can edit records and leaderboards.
+<img src="example.jpg">
